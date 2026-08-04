@@ -1,8 +1,6 @@
 # Hi, I'm Nife 👋
 
-Backend & Cloud Software Engineer with a background in Platform Engineering.
-
-I'm passionate about building scalable, cloud-native applications using Python and AWS.
+I'm a Backend & Cloud Software Engineer with a background in Platform Engineering. I enjoy building cloud-native applications with Python and AWS, combining production cloud experience with modern backend development.
 
 ## 🚀 Tech Stack
 
@@ -18,10 +16,10 @@ I'm passionate about building scalable, cloud-native applications using Python a
 ## 📌 Featured Projects
 
 ### 🏋️ FitTrack
-A cloud-native fitness tracking application built with FastAPI, React and AWS.
+A cloud-native fitness-tracking application built with FastAPI, React, and AWS.
 
 ### 📚 Pause Study Break
-A Flask web application helping students manage study sessions and wellbeing.
+A Flask web application that helps students manage study sessions and well-being.
 
 ## 📜 Certifications
 
@@ -36,6 +34,12 @@ A Flask web application helping students manage study sessions and wellbeing.
 - Kubernetes
 - Software Architecture
 - Testing & Clean Code
+
+## 🚧 Currently Building
+
+- Expanding FitTrack with new features
+- Deepening backend engineering skills
+- Exploring Kubernetes and cloud architecture
 
 ## 📫 Connect with me
 
